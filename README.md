@@ -6,7 +6,7 @@
 
 Seam Snap
 
-Last updated 2026-12-19
+Last updated 2026-12-20
 
 ### What the app uses
 
@@ -18,13 +18,19 @@ No app account, advertising, analytics or tracking. If your source is in cloud s
 
 Save PNG and Share use a flattened copy. Solid covers replace the pixels they cover in that copy. Check the whole image for other visible copies of a detail. A person or service you choose receives the export and handles it under their own policies.
 
-The app has no automatic sync. Choose On My iPhone or On My iPad for a local file. Select a cloud folder only if you want a copy there. Apple processes purchases and restorations and provides the app with purchase status. The app does not receive payment card details.
+Choose On My iPhone or On My iPad for a local file. Select a cloud folder only if you want a copy there. Apple processes purchases and restorations and provides the app with purchase status. The app does not receive payment card details.
+
+### Optional private iCloud sync
+
+Saved crops stay on this device by default. With Full Access, you can choose Settings → Sync saved crops and confirm a merge. Apple’s iCloud Drive then stores crop names, top and bottom pixel counts, record identifiers and edit times in your private iCloud account. This keeps saved crops available on your other devices using the same account. The developer has no access to this library and operates no server for it.
+
+Seam Snap never syncs screenshots, redactions, file references, appearance or undo history. A local account marker and sync preference keep transfers and deletion requests tied to the account you chose. Turning sync off stops transfers and leaves the existing iCloud copy in place.
 
 ### Keeping and deleting data
 
-The active images, edits and undo history stay in memory until you replace the set, end the session or clear the app. Named crop settings, appearance preferences and review prompt counters stay on this device. Device backups may include these saved settings.
+The active images, edits and undo history stay in memory until you replace the set, end the session or clear the app. Appearance preferences and review prompt counters stay on this device. Saved crops remain until you remove them. Device backups may include these saved settings.
 
-To clear local data, open Settings → About &amp; Privacy → Delete all saved data and confirm. To remove a saved crop on its own, use the trash button in Crop bars. Original images, exported files, copies sent to others, device backups and your Apple purchase history are outside this deletion. Manage those separately in their original locations.
+Use the trash button in Crop bars to remove one crop. While sync is enabled, this deletion also syncs. The library retains its identifier and deletion time to keep old copies from bringing it back. To clear the whole library, open Settings → About &amp; Privacy → Delete all saved data. Check the confirmation for the linked iCloud copy. If cloud removal fails, return to the original account and choose Retry iCloud Deletion in Settings, or choose Keep iCloud Copy to cancel the request. Original images, exported files, copies sent to others, device backups and your Apple purchase history are outside this deletion. Manage those separately in their original locations.
 
 ### This website and support
 
