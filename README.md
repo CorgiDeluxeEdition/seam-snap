@@ -30,7 +30,7 @@ To clear local data, open Settings → About &amp; Privacy → Delete all saved 
 
 GitHub Pages hosts these pages and logs visitors’ IP addresses for security. This site adds no analytics or advertising cookies. Opening a public issue shares your GitHub username and your message with the developer and other visitors. Posts can remain visible after an issue is closed. You can edit or remove your own comments where GitHub permits. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.
 
-We use issue reports to answer questions and troubleshoot the app. Any changes to this policy will appear on this page with an updated date.
+When you email support, the developer receives your email address and message through email providers. We use support emails and public issue reports to answer questions and troubleshoot the app. You can email us to request deletion of your support correspondence. Any changes to this policy will appear on this page with an updated date.
 
 ### Contact
 
