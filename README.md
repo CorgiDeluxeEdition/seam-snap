@@ -6,11 +6,13 @@
 
 Seam Snap
 
-Last updated 2026-12-20
+Last updated 2026-12-21
+
+<strong>In short:</strong> the screenshots you pick are processed on your iPhone or iPad, and Seam Snap does not upload them. The developer collects nothing. Saved crop settings can sync through your iCloud, and only if you turn that on.
 
 ### What the app uses
 
-Seam Snap uses the screenshots you choose in the system Photos or Files picker to line up rows and create a new image. It processes the images on your device. The developer never receives your screenshots. The app does not request broad access to Photos, your microphone or your camera. You can cancel the picker at any time.
+Seam Snap uses the screenshots you choose in the system Photos or Files picker to line up rows and create a new image. It processes the images on your device, including when you ask it to look for email addresses or numbers to cover. The developer never receives your screenshots. The app does not request broad access to Photos, your microphone or your camera. You can cancel the picker at any time. If you choose Save Image when sharing, iOS asks to let Seam Snap add that picture to Photos. It still cannot read your library.
 
 No app account, advertising, analytics or tracking. If your source is in cloud storage, the system or file provider may download your selection.
 
@@ -27,6 +29,8 @@ Saved crops stay on this device by default. With Full Access, you can choose Set
 Seam Snap never syncs screenshots, redactions, file references, appearance or undo history. A local account marker and sync preference keep transfers and deletion requests tied to the account you chose. Turning sync off stops transfers and leaves the existing iCloud copy in place.
 
 ### Keeping and deleting data
+
+Permission to add images to Photos can be turned off in the Settings app.
 
 The active images, edits and undo history stay in memory until you replace the set, end the session or clear the app. Appearance preferences and review prompt counters stay on this device. Saved crops remain until you remove them. Device backups may include these saved settings.
 
