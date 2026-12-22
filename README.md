@@ -18,7 +18,7 @@ No app account, advertising, analytics or tracking. If your source is in cloud s
 
 ### Sharing and services
 
-Save PNG and Share use a flattened copy. Solid covers replace the pixels they cover in that copy. Check the whole image for other visible copies of a detail. A person or service you choose receives the export and handles it under their own policies.
+Save PNG and Share use a new copy of the picture. Solid covers replace the pixels they cover in that copy. Check the whole image for other visible copies of a detail. A person or service you choose receives the export and handles it under their own policies.
 
 Choose On My iPhone or On My iPad for a local file. Select a cloud folder only if you want a copy there. Apple processes purchases and restorations and provides the app with purchase status. The app does not receive payment card details.
 
