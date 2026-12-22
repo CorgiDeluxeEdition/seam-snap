@@ -30,7 +30,7 @@ Seam Snap never syncs screenshots, redactions, file references, appearance or un
 
 ### Keeping and deleting data
 
-Permission to add images to Photos can be turned off in the Settings app.
+You can turn off permission to add images to Photos in the Settings app.
 
 The active images, edits and undo history stay in memory until you replace the set, end the session or clear the app. Appearance preferences and review prompt counters stay on this device. Saved crops remain until you remove them. Device backups may include these saved settings.
 
