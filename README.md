@@ -6,35 +6,37 @@
 
 Seam Snap
 
-Last updated 2026-12-21
+Last updated 2026-12-23
 
-<strong>In short:</strong> the screenshots you pick are processed on your iPhone or iPad, and Seam Snap does not upload them. The developer collects nothing. Saved crop settings can sync through your iCloud, and only if you turn that on.
+<strong>In short:</strong> the screenshots you pick are worked on in your iPhone or iPad, and Seam Snap does not upload them. The developer collects nothing. Saved crop sizes can sync through your iCloud, and only if you turn that on.
 
 ### What the app uses
 
-Seam Snap uses the screenshots you choose in the system Photos or Files picker to line up rows and create a new image. It processes the images on your device, including when you ask it to look for email addresses or numbers to cover. The developer never receives your screenshots. The app does not request broad access to Photos, your microphone or your camera. You can cancel the picker at any time. If you choose Save Image when sharing, iOS asks to let Seam Snap add that picture to Photos. It still cannot read your library.
+Seam Snap uses the screenshots you choose in Apple’s photo picker or in Files to line up their rows and make a new picture. All of it happens on your device, also when you ask it to look for email addresses or numbers to cover. If your pictures carry the time they were taken, that time is used to suggest their order and is not kept. The developer never receives your screenshots. If a picture lies in cloud storage, that service may download it for you.
 
-No app account, advertising, analytics or tracking. If your source is in cloud storage, the system or file provider may download your selection.
+The app asks for no access to your photo library, camera or microphone. If you choose Save Image when sharing, iOS asks to let Seam Snap add that picture to Photos. It still cannot see your other photos.
+
+### What the app keeps
+
+Your screenshots, edits and undo steps stay in memory and are gone when you replace them or close the app. On your device the app keeps only the crop sizes you saved with their names, the frame, paper and colors you chose, and how often you saved a picture, so that Apple’s question for a rating comes rarely. Your own device backup may include these.
 
 ### Sharing and services
 
-Save PNG and Share use a new copy of the picture. Solid covers replace the pixels they cover in that copy. Check the whole image for other visible copies of a detail. A person or service you choose receives the export and handles it under their own policies.
+What you save or share is a new copy of the picture. The black boxes replace the pixels under them in that copy. A person or service you send it to handles it under their own rules. The app has no account, ads, analytics or tracking. Apple handles purchases and restores.
 
-Choose On My iPhone or On My iPad for a local file. Select a cloud folder only if you want a copy there. Apple processes purchases and restorations and provides the app with purchase status. The app does not receive payment card details.
+So that your purchase still counts when Apple’s service does not answer, the app keeps a note of the last purchase Apple confirmed in this device’s keychain: its number and date, and whether it came through your family. The note stays on this device, even after you remove the app, and is deleted when Apple reports a refund.
 
-### Optional private iCloud sync
+### Optional sync with your own iCloud
 
-Saved crops stay on this device by default. With Full Access, you can choose Settings → Sync saved crops and confirm a merge. Apple’s iCloud Drive then stores crop names, top and bottom pixel counts, record identifiers and edit times in your private iCloud account. This keeps saved crops available on your other devices using the same account. The developer has no access to this library and operates no server for it.
+Sync is off until you turn on Sync saved crops in Settings, with Full Access. Then the names and sizes of your saved crops, and when they were changed or deleted, are stored in your own private iCloud for your other devices. Screenshots, black boxes, colors and undo steps are never synced. The developer cannot see any of it and has no server for it. Turning sync off leaves the copy in iCloud where it is. A mark of the account you chose stays on the device, so that sync and deleting never touch another one.
 
-Seam Snap never syncs screenshots, redactions, file references, appearance or undo history. A local account marker and sync preference keep transfers and deletion requests tied to the account you chose. Turning sync off stops transfers and leaves the existing iCloud copy in place.
+So that two devices that were without internet do not undo each other’s changes, the iCloud copy also holds a short random name for each of your devices and a count of its changes. While sync is on, the app also keeps the state of the last sync on your device, and a copy of it in your own device backup, so that a new phone can go on from there. Earlier wordings of changed crops stay on your device alone, for up to 60 days. To tell a phone from the one it was set up from, the app keeps the identifier that iOS gives this developer on your device. It is not sent to the developer.
 
 ### Keeping and deleting data
 
 You can turn off permission to add images to Photos in the Settings app.
 
-The active images, edits and undo history stay in memory until you replace the set, end the session or clear the app. Appearance preferences and review prompt counters stay on this device. Saved crops remain until you remove them. Device backups may include these saved settings.
-
-Use the trash button in Crop bars to remove one crop. While sync is enabled, this deletion also syncs. The library retains its identifier and deletion time to keep old copies from bringing it back. To clear the whole library, open Settings → About &amp; Privacy → Delete all saved data. Check the confirmation for the linked iCloud copy. If cloud removal fails, return to the original account and choose Retry iCloud Deletion in Settings, or choose Keep iCloud Copy to cancel the request. Original images, exported files, copies sent to others, device backups and your Apple purchase history are outside this deletion. Manage those separately in their original locations.
+The trash button in Crop bars removes a saved crop, with sync on also from your other devices. The app keeps a short note that it was deleted, so that an older copy does not bring it back. <strong>Settings → About &amp; Privacy → Delete all saved data</strong> removes everything the app keeps on this device, and the copy in iCloud too if you use sync. If iCloud cannot be reached, go back to the same iCloud account and choose <strong>Retry iCloud Deletion</strong> in Settings, or <strong>Keep iCloud Copy</strong>. Your original pictures, saved files, copies you sent and earlier device backups are not touched.
 
 ### This website and support
 
